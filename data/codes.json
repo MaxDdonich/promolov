@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-07T23:49:24.7946064+00:00",
+  "updatedAt": "2026-12-08T10:55:29.4228664+00:00",
   "generator": "PromoLov collector v2",
   "stats": {
-    "total": 228,
-    "confirmed": 175,
-    "likely": 37,
-    "single": 16,
+    "total": 222,
+    "confirmed": 174,
+    "likely": 31,
+    "single": 17,
     "expired": 0,
-    "services": 40,
+    "services": 35,
     "sources": 45
   },
   "sources": [
@@ -435,9 +435,14 @@
       "sourceCount": 3,
       "evidence": [
         {
-          "source": "ecosum.ru",
-          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
+          "source": "okodo.ru · Яндекс Еда",
+          "url": "https://okodo.ru/yandex-eda/",
           "works": 0
+        },
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
+          "works": 203
         },
         {
           "source": "okodo.ru · Деливери",
@@ -450,13 +455,8 @@
           "works": 0
         },
         {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 201
-        },
-        {
-          "source": "okodo.ru · Яндекс Еда",
-          "url": "https://okodo.ru/yandex-eda/",
+          "source": "ecosum.ru",
+          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
           "works": 0
         }
       ],
@@ -464,8 +464,8 @@
         "Яндекс Еда"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Яндекс Еда",
@@ -483,10 +483,10 @@
       ],
       "conditions": [
         "Экономия 20% на всё в ресторанах с отметкой -20% действует при использовании промокода.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
-      "works": 2852,
+      "expiresInDays": 24,
+      "works": 2858,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -508,13 +508,13 @@
         {
           "source": "promokod.com",
           "url": "https://promokod.com/coupon-store/eda-yandex-ru",
-          "works": 2852
+          "works": 2858
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Яндекс Еда",
@@ -533,10 +533,10 @@
       "conditions": [
         "При первом заказе из ресторанов и магазинов на сумму от 800 рублей с промокодом предоставляется скидка 400 рублей.",
         "Минимальный заказ — от 800 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
-      "works": 3626,
+      "expiresInDays": 24,
+      "works": 3636,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -561,13 +561,13 @@
         {
           "source": "promokod.com",
           "url": "https://promokod.com/coupon-store/eda-yandex-ru",
-          "works": 3626
+          "works": 3636
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -588,7 +588,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 224362,
+      "works": 224414,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -606,20 +606,20 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 224362
-        },
-        {
           "source": "promokod.com",
           "url": "https://promokod.com/coupon-store/dodopizza-ru",
           "works": 105
+        },
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/dodopizza",
+          "works": 224414
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -640,7 +640,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 45139,
+      "works": 45154,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -658,20 +658,20 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 45139
-        },
-        {
           "source": "promokod.com",
           "url": "https://promokod.com/coupon-store/dodopizza-ru",
           "works": 380
+        },
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/dodopizza",
+          "works": 45154
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -692,7 +692,7 @@
         "Источники: hi-tech.mail.ru",
         "Минимальный заказ — от 700 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -711,9 +711,9 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "okodo.ru · Самокат",
-          "url": "https://okodo.ru/samokat/",
-          "works": 0
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/samokat",
+          "works": 78229
         },
         {
           "source": "okodo.ru · Все коды",
@@ -721,17 +721,17 @@
           "works": 0
         },
         {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/samokat",
-          "works": 78088
+          "source": "okodo.ru · Самокат",
+          "url": "https://okodo.ru/samokat/",
+          "works": 0
         }
       ],
       "alsoServices": [
         "Самокат"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Ашан",
@@ -752,8 +752,8 @@
         "до 28 февр. 2027 г.",
         "Минимальный заказ — от 4000 ₽"
       ],
-      "expiresInDays": 84,
-      "works": 18501,
+      "expiresInDays": 83,
+      "works": 18586,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -773,7 +773,7 @@
         {
           "source": "promokod.store · Еда 1",
           "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 18501
+          "works": 18586
         },
         {
           "source": "promokodi.komukupon.ru",
@@ -783,8 +783,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -804,7 +804,7 @@
         "до 31.12",
         "Источники: Admitad, hi-tech.mail.ru"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -820,11 +820,6 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "okodo.ru · Все коды",
-          "url": "https://okodo.ru/",
-          "works": 0
-        },
-        {
           "source": "okodo.ru · Sushi Master",
           "url": "https://okodo.ru/sushi-master/",
           "works": 0
@@ -832,15 +827,20 @@
         {
           "source": "promokod.store · Еда 3",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=3",
-          "works": 16505
+          "works": 16579
+        },
+        {
+          "source": "okodo.ru · Все коды",
+          "url": "https://okodo.ru/",
+          "works": 0
         }
       ],
       "alsoServices": [
         "sushi-master"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -861,7 +861,7 @@
         "Источники: Admitad",
         "Минимальный заказ — от 4500 ₽"
       ],
-      "expiresInDays": 22,
+      "expiresInDays": 21,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -884,7 +884,7 @@
         {
           "source": "promokod.store · Еда 1",
           "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 29440
+          "works": 29573
         },
         {
           "source": "okodo.ru · Все коды",
@@ -901,8 +901,8 @@
         "Глобус"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Ozon Fresh",
@@ -937,20 +937,20 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "promocodex.ru · Еда",
-          "url": "https://promocodex.ru/categories/food/",
-          "works": 0
-        },
-        {
           "source": "promokod.com",
           "url": "https://promokod.com/coupon-store/ozonfresh",
           "works": 1006
+        },
+        {
+          "source": "promocodex.ru · Еда",
+          "url": "https://promocodex.ru/categories/food/",
+          "works": 0
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Vipfish",
@@ -971,7 +971,7 @@
         "до без ограничения"
       ],
       "expiresInDays": null,
-      "works": 36497,
+      "works": 36662,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -989,22 +989,22 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "promokod.store · Еда 1",
-          "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 36497
-        },
-        {
           "source": "okodo.ru · Все коды",
           "url": "https://okodo.ru/",
           "works": 0
+        },
+        {
+          "source": "promokod.store · Еда 1",
+          "url": "https://promokod.store/promokody/eda-i-napitki",
+          "works": 36662
         }
       ],
       "alsoServices": [
         "Доставка еды"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "BeFit",
@@ -1025,7 +1025,7 @@
         "до без ограничения"
       ],
       "expiresInDays": null,
-      "works": 20588,
+      "works": 20683,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -1050,63 +1050,15 @@
         {
           "source": "promokod.store · Еда 3",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=3",
-          "works": 20588
+          "works": 20683
         }
       ],
       "alsoServices": [
         "Доставка еды"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
-    },
-    {
-      "service": "FoodBand",
-      "code": "ВСЕВМЕСТЕ",
-      "type": "fixed",
-      "value": 3590,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Сет из 5 пицц всего за 3590 рублей",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Истекает через 24 дня"
-      ],
-      "expiresInDays": 24,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": false,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": "returning",
-      "sourceName": "pickpoint.ru",
-      "sourceUrl": "https://pickpoint.ru/promokod/category/dostavka-edi/",
-      "confidence": 80,
-      "verification": "confirmed",
-      "verificationMethod": "multi-source",
-      "sourceCount": 2,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        },
-        {
-          "source": "pickpoint.ru",
-          "url": "https://pickpoint.ru/promokod/category/dostavka-edi/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 28
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Дикси",
@@ -1146,8 +1098,8 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "ecosum.ru",
-          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
+          "source": "okodo.ru · Яндекс Еда",
+          "url": "https://okodo.ru/yandex-eda/",
           "works": 0
         },
         {
@@ -1161,8 +1113,8 @@
           "works": 0
         },
         {
-          "source": "okodo.ru · Яндекс Еда",
-          "url": "https://okodo.ru/yandex-eda/",
+          "source": "ecosum.ru",
+          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
           "works": 0
         }
       ],
@@ -1170,8 +1122,8 @@
         "Яндекс Еда"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -1211,8 +1163,8 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "ecosum.ru",
-          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
+          "source": "okodo.ru · Яндекс Еда",
+          "url": "https://okodo.ru/yandex-eda/",
           "works": 0
         },
         {
@@ -1221,8 +1173,8 @@
           "works": 0
         },
         {
-          "source": "okodo.ru · Яндекс Еда",
-          "url": "https://okodo.ru/yandex-eda/",
+          "source": "ecosum.ru",
+          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
           "works": 0
         }
       ],
@@ -1230,8 +1182,8 @@
         "Яндекс Еда"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -1271,8 +1223,8 @@
       "sourceCount": 2,
       "evidence": [
         {
-          "source": "ecosum.ru",
-          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
+          "source": "okodo.ru · Яндекс Еда",
+          "url": "https://okodo.ru/yandex-eda/",
           "works": 0
         },
         {
@@ -1281,8 +1233,8 @@
           "works": 0
         },
         {
-          "source": "okodo.ru · Яндекс Еда",
-          "url": "https://okodo.ru/yandex-eda/",
+          "source": "ecosum.ru",
+          "url": "https://www.ecosum.ru/promokody-yandex-eda/",
           "works": 0
         }
       ],
@@ -1290,8 +1242,8 @@
         "Яндекс Еда"
       ],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Яндекс Еда",
@@ -1312,7 +1264,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 351,
+      "works": 353,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -1332,13 +1284,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 351
+          "works": 353
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/03/2026 00:29:49",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 13
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 14
     },
     {
       "service": "Яндекс Еда",
@@ -1357,10 +1309,10 @@
       "conditions": [
         "Выбирай рестораны со значком Ultima, оформляй заказ и экономь 500 рублей! Действует на два заказа от 2000 рублей.",
         "Минимальный заказ — от 2000 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
-      "works": 658,
+      "expiresInDays": 24,
+      "works": 659,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -1377,13 +1329,13 @@
         {
           "source": "promokod.com",
           "url": "https://promokod.com/coupon-store/eda-yandex-ru",
-          "works": 658
+          "works": 659
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -1402,9 +1354,9 @@
       "conditions": [
         "Промокод действует три раза до 31 декабря 2026.",
         "Минимальный заказ — от 1000 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 414,
       "fails": 0,
       "existingUsers": true,
@@ -1430,8 +1382,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -1450,9 +1402,9 @@
       "conditions": [
         "Только для жителей г. Якутска. Заказывай пиццу, закуску и напитки на сумму от 1000 рублей, используй промокод и получи скидку 250 рублей! Предложение действует с 10:00 до 16:00 при заказе в зале или навынос.",
         "Минимальный заказ — от 1000 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 493,
       "fails": 0,
       "existingUsers": true,
@@ -1477,8 +1429,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Яндекс Еда",
@@ -1499,7 +1451,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 727,
+      "works": 729,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -1519,13 +1471,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 727
+          "works": 729
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Ozon Fresh",
@@ -1544,9 +1496,9 @@
       "conditions": [
         "Скидка 30% действует на товары из специального каталога при заказе от 3000 рублей.",
         "Минимальный заказ — от 3000 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 1056,
       "fails": 0,
       "existingUsers": true,
@@ -1569,8 +1521,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -1591,7 +1543,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 5320,
+      "works": 5323,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -1610,13 +1562,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 5320
+          "works": 5323
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -1638,7 +1590,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 1656,
+      "works": 1660,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -1660,13 +1612,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 1656
+          "works": 1660
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -1688,7 +1640,7 @@
         "Срок действия — примерно 10 дн."
       ],
       "expiresInDays": 10,
-      "works": 741,
+      "works": 769,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -1714,13 +1666,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 741
+          "works": 769
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Додо Пицца",
@@ -1742,7 +1694,7 @@
         "Срок действия — примерно 10 дн."
       ],
       "expiresInDays": 10,
-      "works": 426,
+      "works": 449,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -1768,13 +1720,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 426
+          "works": 449
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Самокат",
@@ -1795,7 +1747,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 965,
+      "works": 1006,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -1815,13 +1767,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/samokat",
-          "works": 965
+          "works": 1006
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Додо Пицца",
@@ -1842,7 +1794,7 @@
         "Срок действия — примерно 10 дн."
       ],
       "expiresInDays": 10,
-      "works": 2180,
+      "works": 2282,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -1871,13 +1823,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 2180
+          "works": 2282
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Перекрёсток",
@@ -1895,9 +1847,9 @@
       ],
       "conditions": [
         "Купон со скидкой 15% действует на первый заказ в Перекрёстке.",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 404,
       "fails": 0,
       "existingUsers": false,
@@ -1923,8 +1875,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Priem.menu",
@@ -1944,8 +1896,8 @@
         "Скидка: 1 000 ₽",
         "до 23 янв. 2027 г."
       ],
-      "expiresInDays": 48,
-      "works": 16273,
+      "expiresInDays": 47,
+      "works": 16348,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -1962,13 +1914,13 @@
         {
           "source": "promokod.store · Еда 1",
           "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 16273
+          "works": 16348
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 37
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 38
     },
     {
       "service": "ВкусВилл",
@@ -1987,9 +1939,9 @@
       "conditions": [
         "Скидка 350 р. на первый онлайн-заказ на сумму от 2500р.",
         "Минимальный заказ — от 2500 ₽",
-        "Срок действия — примерно 56 дн."
+        "Срок действия — примерно 55 дн."
       ],
-      "expiresInDays": 56,
+      "expiresInDays": 55,
       "works": 183,
       "fails": 0,
       "existingUsers": true,
@@ -2015,8 +1967,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -2035,9 +1987,9 @@
       "conditions": [
         "Скидка 300 р. на первый онлайн-заказ на сумму от 1500р.",
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 56 дн."
+        "Срок действия — примерно 55 дн."
       ],
-      "expiresInDays": 56,
+      "expiresInDays": 55,
       "works": 253,
       "fails": 0,
       "existingUsers": true,
@@ -2063,8 +2015,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Domino's Pizza",
@@ -2084,8 +2036,8 @@
         "Скидка: 300 ₽",
         "до 31 дек. 2026 г."
       ],
-      "expiresInDays": 25,
-      "works": 23752,
+      "expiresInDays": 24,
+      "works": 23862,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -2105,13 +2057,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 23752
+          "works": 23862
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -2160,8 +2112,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Перекрёсток",
@@ -2179,9 +2131,9 @@
       ],
       "conditions": [
         "При заказе колбасы, ветчины, сосисок и других колбасных изделий из подборки, ввод промокода при первой покупке даёт выгоду 25%!",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 131,
       "fails": 0,
       "existingUsers": true,
@@ -2204,8 +2156,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -2223,9 +2175,9 @@
       ],
       "conditions": [
         "Промокод даёт скидку 25% на молочные продукты из подборки. Введите его при первой покупке и сэкономьте 25%!",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 186,
       "fails": 0,
       "existingUsers": true,
@@ -2248,8 +2200,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Domino's Pizza",
@@ -2269,8 +2221,8 @@
         "Скидка: 20%",
         "до 31 дек. 2026 г."
       ],
-      "expiresInDays": 25,
-      "works": 29601,
+      "expiresInDays": 24,
+      "works": 29732,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -2290,13 +2242,13 @@
         {
           "source": "promokod.store · Еда 1",
           "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 29601
+          "works": 29732
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -2317,7 +2269,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 233,
+      "works": 234,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -2336,13 +2288,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 233
+          "works": 234
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -2364,7 +2316,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 255,
+      "works": 256,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -2383,13 +2335,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/dodopizza",
-          "works": 255
+          "works": 256
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -2407,9 +2359,9 @@
       ],
       "conditions": [
         "Заказывай блюда навынос, вводи промокод и получай скидку 20%! Действует от минимальной суммы заказа. Действует в гг. Самаре, Новокуйбышевске, Кемерове и Якутске.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 275,
       "fails": 0,
       "existingUsers": true,
@@ -2439,8 +2391,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Тануки",
@@ -2461,8 +2413,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 1990 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 18838,
+      "expiresInDays": 20,
+      "works": 18921,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -2482,13 +2434,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 18838
+          "works": 18921
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Тануки",
@@ -2509,8 +2461,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 2190 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 16235,
+      "expiresInDays": 20,
+      "works": 16309,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -2530,13 +2482,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 16235
+          "works": 16309
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Тануки",
@@ -2557,8 +2509,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 1190 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 24004,
+      "expiresInDays": 20,
+      "works": 24115,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -2575,13 +2527,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 24004
+          "works": 24115
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Тануки",
@@ -2602,8 +2554,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 1490 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 21418,
+      "expiresInDays": 20,
+      "works": 21513,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -2623,13 +2575,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 21418
+          "works": 21513
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Перекрёсток",
@@ -2647,9 +2599,9 @@
       ],
       "conditions": [
         "Заказ на любую сумму с промокодом включает бесплатную доставку и скидку 5% от стоимости товаров в чеке.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 288,
       "fails": 0,
       "existingUsers": true,
@@ -2675,8 +2627,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -2695,9 +2647,9 @@
       "conditions": [
         "СКИДКА 750 РУБЛЕЙ ОТ 1500 РУБЛЕЙ ДЕЙСТВУЕТ НА ПЕРВЫЙ ЗАКАЗ ЧЕРЕЗ МОБИЛЬНОЕ ПРИЛОЖЕНИЕ «ПЕРЕКРЕСТОК». АКЦИЯ ДЕЙСТВУЕТ ДО 23 ДЕКАБРЯ 2026 Г. ВКЛЮЧИТЕЛЬНО. ТОЛЬКО ДЛЯ ГОРОДОВ: ВОЛГОГРАД, ЕКАТЕРИНБУРГ, ТУЛА, САМАРА, СОЧИ, НИЖНИЙ НОВГОРОД, КУРСК",
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 294,
       "fails": 0,
       "existingUsers": false,
@@ -2730,8 +2682,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -2750,9 +2702,9 @@
       "conditions": [
         "Скидка 550 рублей от 1500 рублей - действует только для новых пользователей.",
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 279,
       "fails": 0,
       "existingUsers": false,
@@ -2778,8 +2730,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -2797,53 +2749,6 @@
       ],
       "conditions": [
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 24 дн."
-      ],
-      "expiresInDays": 24,
-      "works": 242,
-      "fails": 0,
-      "existingUsers": false,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "firstOrder",
-        "wholeCart"
-      ],
-      "sourceName": "promokod.pikabu.ru",
-      "sourceUrl": "https://promokod.pikabu.ru/shops/samokat",
-      "confidence": 72,
-      "verification": "confirmed",
-      "verificationMethod": "history",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/samokat",
-          "works": 242
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
-    },
-    {
-      "service": "Самокат",
-      "code": "DCKWQ9UEM",
-      "type": "fixed",
-      "value": 500,
-      "maxDiscount": 0,
-      "minOrder": 2000,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Выгода 500 рублей на первый заказ от 2 000 рублей",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Минимальный заказ — от 2000 ₽",
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
@@ -2872,8 +2777,55 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
+    },
+    {
+      "service": "Самокат",
+      "code": "DCKWQ9UEM",
+      "type": "fixed",
+      "value": 500,
+      "maxDiscount": 0,
+      "minOrder": 2000,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "Выгода 500 рублей на первый заказ от 2 000 рублей",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Минимальный заказ — от 2000 ₽",
+        "Срок действия — примерно 24 дн."
+      ],
+      "expiresInDays": 24,
+      "works": 256,
+      "fails": 0,
+      "existingUsers": false,
+      "wholeCart": true,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": [
+        "firstOrder",
+        "wholeCart"
+      ],
+      "sourceName": "promokod.pikabu.ru",
+      "sourceUrl": "https://promokod.pikabu.ru/shops/samokat",
+      "confidence": 72,
+      "verification": "confirmed",
+      "verificationMethod": "history",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/samokat",
+          "works": 256
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "12/02/2026 02:16:28",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Самокат",
@@ -2894,7 +2846,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 129,
+      "works": 134,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -2914,13 +2866,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/samokat",
-          "works": 129
+          "works": 134
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Самокат",
@@ -2941,7 +2893,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 113,
+      "works": 116,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -2961,13 +2913,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/samokat",
-          "works": 113
+          "works": 116
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Самокат",
@@ -2988,7 +2940,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 72,
+      "works": 78,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -3008,13 +2960,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/samokat",
-          "works": 72
+          "works": 78
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Перекрёсток",
@@ -3032,9 +2984,9 @@
       ],
       "conditions": [
         "Скидка 25% на кофе и чай из большого ассортимента по промокоду. Предложение распространяется только на первый заказ.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 73,
       "fails": 0,
       "existingUsers": false,
@@ -3057,8 +3009,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Тануки",
@@ -3079,8 +3031,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 1390 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 35882,
+      "expiresInDays": 20,
+      "works": 36048,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -3100,13 +3052,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 35882
+          "works": 36048
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Тануки",
@@ -3127,8 +3079,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 1990 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 24837,
+      "expiresInDays": 20,
+      "works": 24948,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -3148,13 +3100,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 24837
+          "works": 24948
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Тануки",
@@ -3175,8 +3127,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 990 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 21001,
+      "expiresInDays": 20,
+      "works": 21096,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": false,
@@ -3193,13 +3145,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 21001
+          "works": 21096
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Тануки",
@@ -3220,8 +3172,8 @@
         "до 27 дек. 2026 г.",
         "Минимальный заказ — от 1090 ₽"
       ],
-      "expiresInDays": 21,
-      "works": 18005,
+      "expiresInDays": 20,
+      "works": 18088,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -3241,13 +3193,13 @@
         {
           "source": "promokod.store · Еда 2",
           "url": "https://promokod.store/promokody/eda-i-napitki?page=2",
-          "works": 18005
+          "works": 18088
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Перекрёсток",
@@ -3265,9 +3217,9 @@
       ],
       "conditions": [
         "Скидка не распространяется на товары со скидками и товары с лейблом \"Низкая цена\". Предложение действует на первый заказ.",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 108,
       "fails": 0,
       "existingUsers": false,
@@ -3290,8 +3242,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Simply Meal RU",
@@ -3311,8 +3263,8 @@
         "Скидка: 19%",
         "до 17 янв. 2027 г."
       ],
-      "expiresInDays": 42,
-      "works": 16402,
+      "expiresInDays": 41,
+      "works": 16476,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -3332,13 +3284,13 @@
         {
           "source": "promokod.store · Еда 1",
           "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 16402
+          "works": 16476
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "Перекрёсток",
@@ -3356,9 +3308,9 @@
       ],
       "conditions": [
         "Промоеод действует на первый заказ",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 216,
       "fails": 0,
       "existingUsers": false,
@@ -3384,8 +3336,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -3406,7 +3358,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 62,
+      "works": 63,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -3426,13 +3378,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 62
+          "works": 63
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Купер",
@@ -3479,8 +3431,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "ВкусВилл",
@@ -3499,9 +3451,9 @@
       "conditions": [
         "Скидка 350 р. на первый онлайн-заказ на сумму от 2500р.",
         "Минимальный заказ — от 2500 ₽",
-        "Срок действия — примерно 56 дн."
+        "Срок действия — примерно 55 дн."
       ],
-      "expiresInDays": 56,
+      "expiresInDays": 55,
       "works": 66,
       "fails": 0,
       "existingUsers": true,
@@ -3527,8 +3479,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -3547,9 +3499,9 @@
       "conditions": [
         "Скидка 300 р. на первый онлайн-заказ на сумму от 1500р.",
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 56 дн."
+        "Срок действия — примерно 55 дн."
       ],
-      "expiresInDays": 56,
+      "expiresInDays": 55,
       "works": 55,
       "fails": 0,
       "existingUsers": true,
@@ -3575,8 +3527,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -3595,9 +3547,9 @@
       "conditions": [
         "Скидка 250 р. на первый онлайн-заказ на сумму от 1250р.",
         "Минимальный заказ — от 1250 ₽",
-        "Срок действия — примерно 56 дн."
+        "Срок действия — примерно 55 дн."
       ],
-      "expiresInDays": 56,
+      "expiresInDays": 55,
       "works": 37,
       "fails": 0,
       "existingUsers": true,
@@ -3623,8 +3575,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -3643,9 +3595,9 @@
       "conditions": [
         "Скидка 250 р. на первый онлайн-заказ на сумму от 1250р.",
         "Минимальный заказ — от 1250 ₽",
-        "Срок действия — примерно 56 дн."
+        "Срок действия — примерно 55 дн."
       ],
-      "expiresInDays": 56,
+      "expiresInDays": 55,
       "works": 58,
       "fails": 0,
       "existingUsers": true,
@@ -3671,8 +3623,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -3717,8 +3669,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -3736,9 +3688,9 @@
       ],
       "conditions": [
         "На шпроты, тунец и другие рыбные консервы — скидка 25% при первой покупке с промокодом.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 25,
       "fails": 0,
       "existingUsers": true,
@@ -3761,8 +3713,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -3780,9 +3732,9 @@
       ],
       "conditions": [
         "Скидка 25% предоставляется на морепродукты из широкого ассортимента по промокоду при первой покупке.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 51,
       "fails": 0,
       "existingUsers": true,
@@ -3805,8 +3757,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -3851,8 +3803,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -3871,9 +3823,9 @@
       "conditions": [
         "Действует на территории: Волгограда, Сочи, Екатеринбурга, Самары, Нижнего Новгорода, Тулы, КурскНе суммируется с другими акциями",
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 17,
       "fails": 0,
       "existingUsers": false,
@@ -3907,8 +3859,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 21:41:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 10
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 11
     },
     {
       "service": "ВкусВилл",
@@ -3929,7 +3881,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 35,
+      "works": 36,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -3949,13 +3901,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/vkusvill",
-          "works": 35
+          "works": 36
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Перекрёсток",
@@ -3974,9 +3926,9 @@
       "conditions": [
         "Скидка не распространяется на товары со скидками и товары с лейблом \"Низкая цена\".",
         "Минимальный заказ — от 2000 ₽",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 32,
       "fails": 0,
       "existingUsers": false,
@@ -4002,8 +3954,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4022,9 +3974,9 @@
       "conditions": [
         "Скидка 250 рублей от 1250 рублей - действует только для новых пользователей",
         "Минимальный заказ — от 1250 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 19,
       "fails": 0,
       "existingUsers": false,
@@ -4050,8 +4002,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -4072,7 +4024,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 24,
+      "works": 25,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -4092,13 +4044,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/vkusvill",
-          "works": 24
+          "works": 25
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Магнит",
@@ -4117,9 +4069,9 @@
       "conditions": [
         "Скидка 35% при покупке от 1200 рублей в Магнит Экспресс. Максимальная сумма скидки 500 рублей.",
         "Минимальный заказ — от 1200 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 27,
       "fails": 0,
       "existingUsers": false,
@@ -4145,8 +4097,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Магнит",
@@ -4165,9 +4117,9 @@
       "conditions": [
         "Скидка 35% при покупке от 1200 рублей в Магнит Экспресс. Максимальная сумма скидки 500 рублей.",
         "Минимальный заказ — от 1200 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 23,
       "fails": 0,
       "existingUsers": false,
@@ -4193,8 +4145,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4212,9 +4164,9 @@
       ],
       "conditions": [
         "К первому заказу можно добавить хлеб или другую выпечку из подборки, применить промокод и получить скидку 25%.",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 50,
       "fails": 0,
       "existingUsers": false,
@@ -4237,8 +4189,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4256,9 +4208,9 @@
       ],
       "conditions": [
         "Скидка 20% на первый заказ рыбы предоставляется при оформлении заказа в магазине Перекресток.",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 18,
       "fails": 0,
       "existingUsers": false,
@@ -4281,8 +4233,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4300,9 +4252,9 @@
       ],
       "conditions": [
         "Предложение действительно для первого заказа. Скидка не применяется на товары, уже имеющие скидку, и товары с пометкой \"Низкая цена\".",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 29,
       "fails": 0,
       "existingUsers": false,
@@ -4325,8 +4277,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4345,9 +4297,9 @@
       "conditions": [
         "Первый заказ в мобильном приложении даёт скидку 10% при активации промокода. Предложение действует на заказы от 1200 рублей.",
         "Минимальный заказ — от 1200 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 14,
       "fails": 0,
       "existingUsers": false,
@@ -4373,8 +4325,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4392,9 +4344,9 @@
       ],
       "conditions": [
         "Минимальный заказ — от 3000 ₽",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 19,
       "fails": 0,
       "existingUsers": false,
@@ -4420,8 +4372,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -4466,8 +4418,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -4513,8 +4465,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -4559,8 +4511,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -4607,8 +4559,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -4648,8 +4600,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -4691,8 +4643,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Pizza Heart (Пицца Харт)",
@@ -4713,7 +4665,7 @@
         "до без ограничения"
       ],
       "expiresInDays": null,
-      "works": 18189,
+      "works": 18273,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": false,
@@ -4730,13 +4682,13 @@
         {
           "source": "promokod.store · Еда 1",
           "url": "https://promokod.store/promokody/eda-i-napitki",
-          "works": 18189
+          "works": 18273
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Перекрёсток",
@@ -4757,7 +4709,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 5,
+      "works": 9,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -4777,13 +4729,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/perekrestok",
-          "works": 5
+          "works": 9
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/26/2026 18:26:45",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 28
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 29
     },
     {
       "service": "Перекрёсток",
@@ -4836,8 +4788,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -4890,8 +4842,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -4933,8 +4885,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -4955,7 +4907,7 @@
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 12,
+      "works": 13,
       "fails": 0,
       "existingUsers": false,
       "wholeCart": true,
@@ -4975,13 +4927,13 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/vkusvill",
-          "works": 12
+          "works": 13
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Перекрёсток",
@@ -5027,8 +4979,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -5047,9 +4999,9 @@
       "conditions": [
         "Максимальная сумма скидки 600 ₽Не суммируется с другими скидками",
         "Минимальный заказ — от 1500 ₽",
-        "Срок действия — примерно 17 дн."
+        "Срок действия — примерно 16 дн."
       ],
-      "expiresInDays": 17,
+      "expiresInDays": 16,
       "works": 3,
       "fails": 0,
       "existingUsers": false,
@@ -5075,8 +5027,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 21:41:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 10
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 11
     },
     {
       "service": "Перекрёсток",
@@ -5122,8 +5074,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -5141,9 +5093,9 @@
       ],
       "conditions": [
         "Скидка не распространяется на товары со скидками и товары с ярлыком \"Низкая цена\".",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 4,
       "fails": 0,
       "existingUsers": false,
@@ -5166,8 +5118,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -5212,8 +5164,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -5231,9 +5183,9 @@
       ],
       "conditions": [
         "Предложение не распространяется на товары с действующими скидками и на продукты с пометкой «Низкая цена».",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 9,
       "fails": 0,
       "existingUsers": false,
@@ -5259,8 +5211,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -5278,9 +5230,9 @@
       ],
       "conditions": [
         "Скидка не применяется к товарам со скидкой и с ярлыком \"Низкая цена\".",
-        "Срок действия — примерно 1368 дн."
+        "Срок действия — примерно 1367 дн."
       ],
-      "expiresInDays": 1368,
+      "expiresInDays": 1367,
       "works": 7,
       "fails": 0,
       "existingUsers": false,
@@ -5303,8 +5255,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -5358,8 +5310,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -5401,8 +5353,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -5444,8 +5396,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -5463,9 +5415,9 @@
       ],
       "conditions": [
         "Минимальный заказ — от 1399 ₽",
-        "Срок действия — примерно 11 дн."
+        "Срок действия — примерно 10 дн."
       ],
-      "expiresInDays": 11,
+      "expiresInDays": 10,
       "works": 1,
       "fails": 0,
       "existingUsers": true,
@@ -5497,8 +5449,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 12
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 13
     },
     {
       "service": "Додо Пицца",
@@ -5516,9 +5468,9 @@
       ],
       "conditions": [
         "Минимальный заказ — от 1499 ₽",
-        "Срок действия — примерно 11 дн."
+        "Срок действия — примерно 10 дн."
       ],
-      "expiresInDays": 11,
+      "expiresInDays": 10,
       "works": 1,
       "fails": 0,
       "existingUsers": true,
@@ -5553,8 +5505,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 12
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 13
     },
     {
       "service": "Купер",
@@ -5603,8 +5555,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Додо Пицца",
@@ -5646,8 +5598,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -5665,9 +5617,9 @@
       ],
       "conditions": [
         "Минимальный заказ — от 2000 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -5693,8 +5645,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/03/2026 00:29:49",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 13
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 14
     },
     {
       "service": "Самокат",
@@ -5739,8 +5691,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -5758,9 +5710,9 @@
       ],
       "conditions": [
         "Минимальный заказ — от 1000 ₽",
-        "Срок действия — примерно 25 дн."
+        "Срок действия — примерно 24 дн."
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 1,
       "fails": 0,
       "existingUsers": false,
@@ -5786,8 +5738,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/03/2026 00:29:49",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 13
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 14
     },
     {
       "service": "Перекрёсток",
@@ -5833,8 +5785,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -5853,9 +5805,9 @@
       "conditions": [
         "Не суммируется с другими акциями",
         "Минимальный заказ — от 1200 ₽",
-        "Срок действия — примерно 17 дн."
+        "Срок действия — примерно 16 дн."
       ],
-      "expiresInDays": 17,
+      "expiresInDays": 16,
       "works": 2,
       "fails": 0,
       "existingUsers": false,
@@ -5881,8 +5833,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 21:41:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 10
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 11
     },
     {
       "service": "Самокат",
@@ -5925,8 +5877,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Магнит",
@@ -5969,8 +5921,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -6016,8 +5968,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Магнит",
@@ -6036,9 +5988,9 @@
       "conditions": [
         "Действует на первый заказ от 1200 ₽ в сервисах «Экспресс» или «Мигом». Действует при заказе товаров с доставкой или самовывозом Действует даже на акционные товары, кроме товаров с отметкой «Финальная цена» Скидка не распространяется на стоимость сборки и доставки товаров Максимальная скидка по промокоду 500 ₽",
         "Минимальный заказ — от 1200 ₽",
-        "Срок действия — примерно 26 дн."
+        "Срок действия — примерно 25 дн."
       ],
-      "expiresInDays": 26,
+      "expiresInDays": 25,
       "works": 1,
       "fails": 0,
       "existingUsers": false,
@@ -6061,8 +6013,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "Купер",
@@ -6108,8 +6060,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -6155,8 +6107,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -6202,8 +6154,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -6220,9 +6172,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Срок действия — примерно 11 дн."
+        "Срок действия — примерно 10 дн."
       ],
-      "expiresInDays": 11,
+      "expiresInDays": 10,
       "works": 2,
       "fails": 0,
       "existingUsers": false,
@@ -6257,8 +6209,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 12
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 13
     },
     {
       "service": "Додо Пицца",
@@ -6310,8 +6262,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -6331,7 +6283,7 @@
         "500 ₽ (от 3000) на повторный заказ в «Азбука Вкуса» и «Азбука Вкуса Daily». Действует до 31 декабря 2026 года включительно.",
         "Минимальный заказ — от 3000 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -6357,8 +6309,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -6378,7 +6330,7 @@
         "500 ₽ (от 2000) на повторный заказ в Dolce Milk. Действует до 31 декабря 2026 года включительно.",
         "Минимальный заказ — от 2000 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -6404,8 +6356,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -6451,8 +6403,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -6472,7 +6424,7 @@
         "400 ₽ (от 1800) на повторный заказ во «ВкусВилл Гипер» и «ВкусВилл Экспресс». Действует до 31 декабря 2026 года включительно.",
         "Минимальный заказ — от 1800 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -6498,8 +6450,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -6519,7 +6471,7 @@
         "300 ₽ (от 3000) на повторный заказ во «АШАН Гипермаркет». Действует до 31 декабря 2026 года включительно.",
         "Минимальный заказ — от 3000 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -6545,8 +6497,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/27/2026 19:57:26",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 24
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 25
     },
     {
       "service": "Яндекс Еда",
@@ -6566,7 +6518,7 @@
         "300 ₽ (от 1500) на повторный заказ во «Улыбка радуги». Действует до 31 декабря 2026 года включительно.",
         "Минимальный заказ — от 1500 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -6592,8 +6544,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/26/2026 18:26:45",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 28
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 29
     },
     {
       "service": "Ozon Fresh",
@@ -6635,8 +6587,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Ozon Fresh",
@@ -6676,8 +6628,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -6721,8 +6673,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Магнит",
@@ -6765,8 +6717,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -6814,8 +6766,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -6864,8 +6816,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -6909,8 +6861,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -6964,8 +6916,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -7011,8 +6963,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -7057,8 +7009,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -7103,8 +7055,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -7150,8 +7102,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -7197,8 +7149,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -7244,8 +7196,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Доставка еды",
@@ -7266,7 +7218,7 @@
         "Источники: hi-tech.mail.ru",
         "Минимальный заказ — от 999 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -7292,8 +7244,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 14:21:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "2 Берега",
@@ -7310,7 +7262,7 @@
         "собрано с сайта"
       ],
       "conditions": [],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -7333,8 +7285,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "ПростоЕда",
@@ -7355,7 +7307,7 @@
         "Есть исключения: оплату частями Промокод применяется на шаге оформления покупки после…",
         "Не суммируется с другими скидками"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -7381,8 +7333,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/03/2026 00:29:49",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 13
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 14
     },
     {
       "service": "Доставка еды",
@@ -7403,7 +7355,7 @@
         "Источники: ecosum.ru",
         "Минимальный заказ — от 3000 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -7422,20 +7374,20 @@
       "sourceCount": 1,
       "evidence": [
         {
-          "source": "okodo.ru · Ашан",
-          "url": "https://okodo.ru/auchan/",
+          "source": "okodo.ru · Все коды",
+          "url": "https://okodo.ru/",
           "works": 0
         },
         {
-          "source": "okodo.ru · Все коды",
-          "url": "https://okodo.ru/",
+          "source": "okodo.ru · Ашан",
+          "url": "https://okodo.ru/auchan/",
           "works": 0
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -7456,7 +7408,7 @@
         "Источники: Admitad",
         "Минимальный заказ — от 6790 ₽"
       ],
-      "expiresInDays": 19,
+      "expiresInDays": 18,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -7487,8 +7439,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -7509,7 +7461,7 @@
         "Источники: hi-tech.mail.ru",
         "Минимальный заказ — от 600 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -7528,20 +7480,20 @@
       "sourceCount": 1,
       "evidence": [
         {
-          "source": "okodo.ru · Все коды",
-          "url": "https://okodo.ru/",
+          "source": "okodo.ru · Яндекс Лавка",
+          "url": "https://okodo.ru/yandex-lavka/",
           "works": 0
         },
         {
-          "source": "okodo.ru · Яндекс Лавка",
-          "url": "https://okodo.ru/yandex-lavka/",
+          "source": "okodo.ru · Все коды",
+          "url": "https://okodo.ru/",
           "works": 0
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Elementaree",
@@ -7584,8 +7536,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Ollis",
@@ -7607,7 +7559,7 @@
         "Только в приложении",
         "Есть исключения: промонаборы и сеты"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -7633,8 +7585,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Domino's Pizza",
@@ -7655,7 +7607,7 @@
         "Есть исключения: наборы",
         "Не суммируется с другими скидками"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -7681,8 +7633,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Магнит",
@@ -7705,7 +7657,7 @@
         "Не суммируется с другими скидками",
         "Минимальный заказ — от 1200 ₽"
       ],
-      "expiresInDays": 25,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -7731,8 +7683,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Купер",
@@ -7778,8 +7730,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -7821,8 +7773,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -7868,8 +7820,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -7912,8 +7864,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -7959,8 +7911,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -8006,8 +7958,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 21:41:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 10
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 11
     },
     {
       "service": "Купер",
@@ -8053,8 +8005,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Domino's Pizza",
@@ -8100,8 +8052,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Sushiwok",
@@ -8149,8 +8101,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Додо Пицца",
@@ -8200,8 +8152,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 11
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 12
     },
     {
       "service": "Rostic's",
@@ -8247,8 +8199,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/26/2026 18:26:45",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 27
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 28
     },
     {
       "service": "Domino's Pizza",
@@ -8294,8 +8246,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -8338,8 +8290,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Самокат",
@@ -8385,8 +8337,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 11
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 12
     },
     {
       "service": "ВкусВилл",
@@ -8432,8 +8384,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -8479,8 +8431,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 13
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 14
     },
     {
       "service": "ВкусВилл",
@@ -8526,8 +8478,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "ВкусВилл",
@@ -8573,8 +8525,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Rostic's",
@@ -8620,8 +8572,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/26/2026 18:26:45",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 27
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 28
     },
     {
       "service": "ЁбиДоёби",
@@ -8664,8 +8616,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Доставка еды",
@@ -8705,20 +8657,20 @@
       "sourceCount": 1,
       "evidence": [
         {
-          "source": "okodo.ru · Магнит",
-          "url": "https://okodo.ru/magnit/",
+          "source": "okodo.ru · Все коды",
+          "url": "https://okodo.ru/",
           "works": 0
         },
         {
-          "source": "okodo.ru · Все коды",
-          "url": "https://okodo.ru/",
+          "source": "okodo.ru · Магнит",
+          "url": "https://okodo.ru/magnit/",
           "works": 0
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -8758,20 +8710,20 @@
       "sourceCount": 1,
       "evidence": [
         {
-          "source": "okodo.ru · Ашан",
-          "url": "https://okodo.ru/auchan/",
+          "source": "okodo.ru · Все коды",
+          "url": "https://okodo.ru/",
           "works": 0
         },
         {
-          "source": "okodo.ru · Все коды",
-          "url": "https://okodo.ru/",
+          "source": "okodo.ru · Ашан",
+          "url": "https://okodo.ru/auchan/",
           "works": 0
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Доставка еды",
@@ -8816,8 +8768,145 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
+    },
+    {
+      "service": "Яндекс Еда",
+      "code": "VHNY27",
+      "type": "fixed",
+      "value": 400,
+      "maxDiscount": 0,
+      "minOrder": 3800,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "Скидка 400 рублей на покупки от 3800 рублей (ВкусВилл Гипер)",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Минимальный заказ — от 3800 ₽",
+        "Срок действия — примерно 24 дн."
+      ],
+      "expiresInDays": 24,
+      "works": 6,
+      "fails": 0,
+      "existingUsers": true,
+      "wholeCart": true,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": [
+        "returning",
+        "wholeCart"
+      ],
+      "sourceName": "promokod.pikabu.ru",
+      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
+      "confidence": 68,
+      "verification": "likely",
+      "verificationMethod": "source",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
+          "works": 6
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "12/07/2026 09:49:29",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 3
+    },
+    {
+      "service": "Яндекс Еда",
+      "code": "VVNY27",
+      "type": "fixed",
+      "value": 300,
+      "maxDiscount": 0,
+      "minOrder": 2600,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "-300 рублей от 2600 рублей во ВкусВилл Экспресс",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Минимальный заказ — от 2600 ₽",
+        "Срок действия — примерно 24 дн."
+      ],
+      "expiresInDays": 24,
+      "works": 9,
+      "fails": 0,
+      "existingUsers": true,
+      "wholeCart": true,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": [
+        "returning",
+        "wholeCart"
+      ],
+      "sourceName": "promokod.pikabu.ru",
+      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
+      "confidence": 68,
+      "verification": "likely",
+      "verificationMethod": "source",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
+          "works": 9
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "12/07/2026 09:49:29",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 3
+    },
+    {
+      "service": "FoodBand",
+      "code": "ВСЕВМЕСТЕ",
+      "type": "fixed",
+      "value": 3590,
+      "maxDiscount": 0,
+      "minOrder": 0,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "Сет из 5 пицц всего за 3590 рублей",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Истекает через 23 дня"
+      ],
+      "expiresInDays": 23,
+      "works": 0,
+      "fails": 0,
+      "existingUsers": true,
+      "wholeCart": false,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": "returning",
+      "sourceName": "pickpoint.ru",
+      "sourceUrl": "https://pickpoint.ru/promokod/category/dostavka-edi/",
+      "confidence": 62,
+      "verification": "likely",
+      "verificationMethod": "source",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "pickpoint.ru",
+          "url": "https://pickpoint.ru/promokod/category/dostavka-edi/",
+          "works": 0
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "11/23/2026 21:21:37",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 29
     },
     {
       "service": "Токио Сити",
@@ -8838,7 +8927,7 @@
         "Заказ от 900 ₽ · до 31 декабря",
         "Минимальный заказ — от 900 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -8864,8 +8953,55 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 37
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 38
+    },
+    {
+      "service": "Яндекс Еда",
+      "code": "MIGOM",
+      "type": "fixed",
+      "value": 350,
+      "maxDiscount": 0,
+      "minOrder": 2100,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "Дисконт 350 рублей на покупки от 2100 рублей (Магнит Мигом)",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Минимальный заказ — от 2100 ₽",
+        "Срок действия — примерно 24 дн."
+      ],
+      "expiresInDays": 24,
+      "works": 8,
+      "fails": 0,
+      "existingUsers": true,
+      "wholeCart": true,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": [
+        "returning",
+        "wholeCart"
+      ],
+      "sourceName": "promokod.pikabu.ru",
+      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
+      "confidence": 62,
+      "verification": "likely",
+      "verificationMethod": "source",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
+          "works": 8
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "12/07/2026 23:49:24",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 2
     },
     {
       "service": "Токио Сити",
@@ -8886,7 +9022,7 @@
         "Заказ от 900 ₽ · до 31 декабря",
         "Минимальный заказ — от 900 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -8912,29 +9048,29 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 14:21:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "Яндекс Еда",
-      "code": "VVNY27",
+      "code": "PRH300",
       "type": "fixed",
       "value": 300,
       "maxDiscount": 0,
-      "minOrder": 2600,
+      "minOrder": 1600,
       "freeDelivery": false,
       "deliveryCost": 149,
-      "title": "-300 рублей от 2600 рублей во ВкусВилл Экспресс",
+      "title": "Минус 300 рублей на заказ от 1600 рублей в Перекрестке",
       "category": [
         "доставка еды",
         "собрано с сайта"
       ],
       "conditions": [
-        "Минимальный заказ — от 2600 ₽",
+        "Минимальный заказ — от 1600 ₽",
         "Срок действия — примерно 24 дн."
       ],
       "expiresInDays": 24,
-      "works": 7,
+      "works": 11,
       "fails": 0,
       "existingUsers": true,
       "wholeCart": true,
@@ -8954,12 +9090,60 @@
         {
           "source": "promokod.pikabu.ru",
           "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 7
+          "works": 11
         }
       ],
       "alsoServices": [],
-      "firstSeenAt": "12/07/2026 09:49:29",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
+      "firstSeenAt": "12/07/2026 23:49:24",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 2
+    },
+    {
+      "service": "Яндекс Еда",
+      "code": "200DOM",
+      "type": "fixed",
+      "value": 200,
+      "maxDiscount": 0,
+      "minOrder": 1200,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "Минус 200 рублей в Fix Price",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Акция действует при заказе от 1200 рублей.",
+        "Минимальный заказ — от 1200 ₽",
+        "Срок действия — примерно 24 дн."
+      ],
+      "expiresInDays": 24,
+      "works": 8,
+      "fails": 0,
+      "existingUsers": true,
+      "wholeCart": true,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": [
+        "returning",
+        "wholeCart"
+      ],
+      "sourceName": "promokod.pikabu.ru",
+      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
+      "confidence": 62,
+      "verification": "likely",
+      "verificationMethod": "source",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "promokod.pikabu.ru",
+          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
+          "works": 8
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "12/07/2026 23:49:24",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
       "seenRuns": 2
     },
     {
@@ -8977,9 +9161,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 24 дня"
+        "Истекает через 23 дня"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9005,8 +9189,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Яндекс Еда",
@@ -9027,7 +9211,7 @@
         "Заказ от 700 ₽ · до 31 декабря",
         "Минимальный заказ — от 700 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9053,8 +9237,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/27/2026 10:51:13",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 23
     },
     {
       "service": "Ашан",
@@ -9075,7 +9259,7 @@
         "Заказ от 2500 ₽ · до 31 декабря",
         "Минимальный заказ — от 2500 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9101,8 +9285,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Domino's Pizza",
@@ -9119,10 +9303,10 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 24 дня",
+        "Истекает через 23 дня",
         "Минимальный заказ — от 1890 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9148,8 +9332,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Rostic's",
@@ -9170,7 +9354,7 @@
         "Заказ от 1500 ₽ · до 31 декабря",
         "Минимальный заказ — от 1500 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9196,8 +9380,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Ашан",
@@ -9214,9 +9398,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 83 дня"
+        "Истекает через 82 дня"
       ],
-      "expiresInDays": 83,
+      "expiresInDays": 82,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9242,8 +9426,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/02/2026 02:16:28",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 14
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 15
     },
     {
       "service": "Ашан",
@@ -9264,7 +9448,7 @@
         "Заказ от 3000 ₽ · до 31 декабря",
         "Минимальный заказ — от 3000 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9290,8 +9474,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Vipfish",
@@ -9312,7 +9496,7 @@
         "Заказ от 3999 ₽ · до 21 декабря",
         "Минимальный заказ — от 3999 ₽"
       ],
-      "expiresInDays": 14,
+      "expiresInDays": 13,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9335,8 +9519,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 14:21:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "Фарфор",
@@ -9357,7 +9541,7 @@
         "Заказ от 2290 ₽ · до 31 декабря",
         "Минимальный заказ — от 2290 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9383,8 +9567,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Sushi Master",
@@ -9405,7 +9589,7 @@
         "Заказ от 1600 ₽ · до 31 декабря",
         "Минимальный заказ — от 1600 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9431,8 +9615,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 14:21:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "allopizza.su",
@@ -9449,10 +9633,10 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 24 дня",
+        "Истекает через 23 дня",
         "Минимальный заказ — от 1299 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9478,8 +9662,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Sushi Master",
@@ -9500,7 +9684,7 @@
         "Заказ от 1500 ₽ · до 31 декабря",
         "Минимальный заказ — от 1500 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": true,
@@ -9526,8 +9710,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 14:21:02",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 36
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 37
     },
     {
       "service": "Яндекс Еда",
@@ -9544,9 +9728,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 24 дня"
+        "Истекает через 23 дня"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9572,8 +9756,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 12
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 13
     },
     {
       "service": "Токио Сити",
@@ -9594,7 +9778,7 @@
         "Первый заказ от 1400 ₽ · до 31 декабря · 2",
         "Минимальный заказ — от 1400 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9613,20 +9797,20 @@
       "sourceCount": 1,
       "evidence": [
         {
-          "source": "promocodex.ru · Суши",
-          "url": "https://promocodex.ru/categories/sushi/",
+          "source": "promocodex.ru · Рестораны",
+          "url": "https://promocodex.ru/categories/restaurants/",
           "works": 0
         },
         {
-          "source": "promocodex.ru · Рестораны",
-          "url": "https://promocodex.ru/categories/restaurants/",
+          "source": "promocodex.ru · Суши",
+          "url": "https://promocodex.ru/categories/sushi/",
           "works": 0
         }
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Яндекс Еда",
@@ -9647,7 +9831,7 @@
         "Первый заказ от 700 ₽ · до 31 декабря",
         "Минимальный заказ — от 700 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9673,8 +9857,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "prostoeda.pro",
@@ -9691,9 +9875,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 24 дня"
+        "Истекает через 23 дня"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9719,8 +9903,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Elementaree",
@@ -9737,9 +9921,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 24 дня"
+        "Истекает через 23 дня"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9765,8 +9949,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Монетка",
@@ -9787,7 +9971,7 @@
         "Первый заказ от 1200 ₽ · до 31 декабря",
         "Минимальный заказ — от 1200 ₽"
       ],
-      "expiresInDays": 24,
+      "expiresInDays": 23,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9813,8 +9997,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Тануки",
@@ -9831,9 +10015,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 20 дней"
+        "Истекает через 19 дней"
       ],
-      "expiresInDays": 20,
+      "expiresInDays": 19,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -9859,332 +10043,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/04/2026 01:30:47",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 12
-    },
-    {
-      "service": "Яндекс Еда",
-      "code": "VHNY27",
-      "type": "fixed",
-      "value": 400,
-      "maxDiscount": 0,
-      "minOrder": 3800,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка 400 рублей на покупки от 3800 рублей (ВкусВилл Гипер)",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Минимальный заказ — от 3800 ₽",
-        "Срок действия — примерно 24 дн."
-      ],
-      "expiresInDays": 24,
-      "works": 4,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "returning",
-        "wholeCart"
-      ],
-      "sourceName": "promokod.pikabu.ru",
-      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
-      "confidence": 60,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 4
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "12/07/2026 09:49:29",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 2
-    },
-    {
-      "service": "Три пирога за 1 399 ₽",
-      "code": "FIRST",
-      "type": "fixed",
-      "value": 1399,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Три пирога за 1 399 ₽",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Пироги №1"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "returning",
-        "wholeCart"
-      ],
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
-    },
-    {
-      "service": "Яндекс Еда",
-      "code": "MIGOM",
-      "type": "fixed",
-      "value": 350,
-      "maxDiscount": 0,
-      "minOrder": 2100,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Дисконт 350 рублей на покупки от 2100 рублей (Магнит Мигом)",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Минимальный заказ — от 2100 ₽",
-        "Срок действия — примерно 24 дн."
-      ],
-      "expiresInDays": 24,
-      "works": 7,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "returning",
-        "wholeCart"
-      ],
-      "sourceName": "promokod.pikabu.ru",
-      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 7
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 1
-    },
-    {
-      "service": "Яндекс Еда",
-      "code": "PRH300",
-      "type": "fixed",
-      "value": 300,
-      "maxDiscount": 0,
-      "minOrder": 1600,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Минус 300 рублей на заказ от 1600 рублей в Перекрестке",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Минимальный заказ — от 1600 ₽",
-        "Срок действия — примерно 24 дн."
-      ],
-      "expiresInDays": 24,
-      "works": 7,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "returning",
-        "wholeCart"
-      ],
-      "sourceName": "promokod.pikabu.ru",
-      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 7
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 1
-    },
-    {
-      "service": "Яндекс Еда",
-      "code": "200DOM",
-      "type": "fixed",
-      "value": 200,
-      "maxDiscount": 0,
-      "minOrder": 1200,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Минус 200 рублей в Fix Price",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Акция действует при заказе от 1200 рублей.",
-        "Минимальный заказ — от 1200 ₽",
-        "Срок действия — примерно 24 дн."
-      ],
-      "expiresInDays": 24,
-      "works": 6,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "returning",
-        "wholeCart"
-      ],
-      "sourceName": "promokod.pikabu.ru",
-      "sourceUrl": "https://promokod.pikabu.ru/shops/eda-yandex",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "promokod.pikabu.ru",
-          "url": "https://promokod.pikabu.ru/shops/eda-yandex",
-          "works": 6
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 1
-    },
-    {
-      "service": "FoodBand",
-      "code": "NEW15",
-      "type": "percent",
-      "value": 25,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка до 25% на заказ в приложении",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "FoodBand"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "returning",
-        "wholeCart"
-      ],
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
-    },
-    {
-      "service": "Скидка 20% в честь дня рождения",
-      "code": "ДР20",
-      "type": "percent",
-      "value": 20,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка 20% в честь дня рождения",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Алло Пицца"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": true,
-      "wholeCart": false,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": "returning",
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 13
     },
     {
       "service": "Дикси",
@@ -10229,54 +10089,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
-    },
-    {
-      "service": "Доставка еды",
-      "code": "YAMAPP",
-      "type": "fixed",
-      "value": 500,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка 500 ₽ на первый заказ в приложении",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Yamdiet"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": false,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "firstOrder",
-        "wholeCart"
-      ],
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Domino's Pizza",
@@ -10319,143 +10133,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
-    },
-    {
-      "service": "Скидка 20% и 1000 баллов на первый заказ",
-      "code": "СТАРТ1000",
-      "type": "percent",
-      "value": 20,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка 20% и 1000 баллов на первый заказ",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Алло Пицца"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": false,
-      "wholeCart": false,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": "firstOrder",
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
-    },
-    {
-      "service": "Скидка 10% на первый заказ в приложении",
-      "code": "APP10",
-      "type": "percent",
-      "value": 10,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка 10% на первый заказ в приложении",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Пироги №1"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": false,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "firstOrder",
-        "wholeCart"
-      ],
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
-    },
-    {
-      "service": "Level Kitchen",
-      "code": "СТАРТ",
-      "type": "percent",
-      "value": 10,
-      "maxDiscount": 0,
-      "minOrder": 0,
-      "freeDelivery": false,
-      "deliveryCost": 149,
-      "title": "Скидка 10% на первый заказ",
-      "category": [
-        "доставка еды",
-        "собрано с сайта"
-      ],
-      "conditions": [
-        "Level Kitchen"
-      ],
-      "expiresInDays": null,
-      "works": 0,
-      "fails": 0,
-      "existingUsers": false,
-      "wholeCart": true,
-      "cities": [],
-      "cityRestricted": false,
-      "collections": [
-        "firstOrder",
-        "wholeCart"
-      ],
-      "sourceName": "fooody.ru",
-      "sourceUrl": "https://fooody.ru/moskva/promo/",
-      "confidence": 58,
-      "verification": "likely",
-      "verificationMethod": "source",
-      "sourceCount": 1,
-      "evidence": [
-        {
-          "source": "fooody.ru",
-          "url": "https://fooody.ru/moskva/promo/",
-          "works": 0
-        }
-      ],
-      "alsoServices": [],
-      "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 22
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "saransk.inyan-rolly",
@@ -10472,9 +10151,9 @@
         "собрано с сайта"
       ],
       "conditions": [
-        "Истекает через 5 дней"
+        "Истекает через 3 дня"
       ],
-      "expiresInDays": 5,
+      "expiresInDays": 3,
       "works": 0,
       "fails": 0,
       "existingUsers": false,
@@ -10500,55 +10179,56 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
-      "service": "Токио Сити",
-      "code": "АДВЕНТ7",
+      "service": "Яндекс Еда",
+      "code": "50GDE13",
       "type": "percent",
       "value": 50,
       "maxDiscount": 0,
-      "minOrder": 0,
+      "minOrder": 700,
       "freeDelivery": false,
       "deliveryCost": 149,
-      "title": "Паста карбонара 2=1 в Токио Сити (7 декабря)",
+      "title": "Скидка -50% на первый заказ от 700 рублей",
       "category": [
         "доставка еды",
         "собрано с сайта"
       ],
       "conditions": [
-        "Скидка: −50%",
-        "Любой заказ · до 7 декабря"
+        "Только на первый заказ",
+        "Заказ от 700 ₽",
+        "Минимальный заказ — от 700 ₽"
       ],
-      "expiresInDays": 0,
+      "expiresInDays": 24,
       "works": 0,
       "fails": 0,
-      "existingUsers": true,
+      "existingUsers": false,
       "wholeCart": true,
       "cities": [],
       "cityRestricted": false,
       "collections": [
-        "returning",
+        "firstOrder",
         "wholeCart"
       ],
-      "sourceName": "promocodex.ru · Суши",
-      "sourceUrl": "https://promocodex.ru/categories/sushi/",
-      "confidence": 49,
+      "sourceName": "promokodi.komukupon.ru",
+      "sourceUrl": "https://promokodi.komukupon.ru/categories/produkty-i-eda/",
+      "confidence": 53,
       "verification": "likely",
       "verificationMethod": "source",
       "sourceCount": 1,
       "evidence": [
         {
-          "source": "promocodex.ru · Суши",
-          "url": "https://promocodex.ru/categories/sushi/",
+          "source": "promokodi.komukupon.ru",
+          "url": "https://promokodi.komukupon.ru/categories/produkty-i-eda/",
           "works": 0
         }
       ],
       "alsoServices": [],
-      "firstSeenAt": "12/07/2026 09:49:29",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 2
+      "firstSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 1
     },
     {
       "service": "Яндекс Еда",
@@ -10594,8 +10274,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Rostic's",
@@ -10641,8 +10321,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Якитория",
@@ -10691,8 +10371,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Якитория",
@@ -10741,8 +10421,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "12/01/2026 06:10:10",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 15
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 16
     },
     {
       "service": "Якитория",
@@ -10791,8 +10471,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Якитория",
@@ -10837,8 +10517,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/23/2026 21:21:37",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 39
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 40
     },
     {
       "service": "Перекрёсток",
@@ -10884,8 +10564,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -10931,8 +10611,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Перекрёсток",
@@ -10975,8 +10655,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Купер",
@@ -11022,8 +10702,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -11066,8 +10746,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "ВкусВилл",
@@ -11112,8 +10792,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "KFC",
@@ -11158,8 +10838,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Тануки",
@@ -11204,8 +10884,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Якитория",
@@ -11255,8 +10935,8 @@
       ],
       "alsoServices": [],
       "firstSeenAt": "11/24/2026 11:42:05",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "seenRuns": 38
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 39
     },
     {
       "service": "Якитория",
@@ -11292,7 +10972,7 @@
       ],
       "sourceName": "t.me/promokod_yakitoria",
       "sourceUrl": "https://t.me/promokod_yakitoria/154",
-      "confidence": 44,
+      "confidence": 47,
       "verification": "single",
       "verificationMethod": "source",
       "sourceCount": 1,
@@ -11304,8 +10984,56 @@
         }
       ],
       "alsoServices": [],
-      "firstSeenAt": "2026-12-07T23:49:24.7946064+00:00",
-      "lastSeenAt": "2026-12-07T23:49:24.7946064+00:00",
+      "firstSeenAt": "12/07/2026 23:49:24",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "seenRuns": 2
+    },
+    {
+      "service": "Токио Сити",
+      "code": "РОЛЛЫ8",
+      "type": "fixed",
+      "value": 650,
+      "maxDiscount": 0,
+      "minOrder": 1190,
+      "freeDelivery": false,
+      "deliveryCost": 149,
+      "title": "Набор Ред Хот Чили Пепперс 2.0 со скидкой в Токио Сити",
+      "category": [
+        "доставка еды",
+        "собрано с сайта"
+      ],
+      "conditions": [
+        "Скидка: −650₽",
+        "Заказ от 1190 ₽ · до 8 декабря",
+        "Минимальный заказ — от 1190 ₽"
+      ],
+      "expiresInDays": 0,
+      "works": 0,
+      "fails": 0,
+      "existingUsers": true,
+      "wholeCart": true,
+      "cities": [],
+      "cityRestricted": false,
+      "collections": [
+        "returning",
+        "wholeCart"
+      ],
+      "sourceName": "promocodex.ru · Суши",
+      "sourceUrl": "https://promocodex.ru/categories/sushi/",
+      "confidence": 46,
+      "verification": "single",
+      "verificationMethod": "source",
+      "sourceCount": 1,
+      "evidence": [
+        {
+          "source": "promocodex.ru · Суши",
+          "url": "https://promocodex.ru/categories/sushi/",
+          "works": 0
+        }
+      ],
+      "alsoServices": [],
+      "firstSeenAt": "2026-12-08T10:55:29.4228664+00:00",
+      "lastSeenAt": "2026-12-08T10:55:29.4228664+00:00",
       "seenRuns": 1
     }
   ]
